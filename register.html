@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Student Registration — CivilPrep</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body data-page="register">
+    <div id="site-header"></div>
+    <main class="section-space auth-background">
+        <div class="container">
+            <div class="form-shell">
+                <div class="text-center mb-4"><span class="eyebrow">Start with one step</span>
+                    <h1 class="h2 fw-bold mt-2">Create your student account</h1>
+                    <p class="text-secondary">Your account is securely saved to CivilPrep.</p>
+                </div>
+                <form class="row g-3 needs-validation" novalidate id="register-form">
+                    <div class="col-md-6"><label class="form-label" for="reg-name">Full name</label><input
+                            class="form-control" id="reg-name" maxlength="100" required placeholder="Your name">
+                        <div class="invalid-feedback">Please enter your name.</div>
+                    </div>
+                    <div class="col-md-6"><label class="form-label" for="reg-email">Email address</label><input
+                            class="form-control" id="reg-email" type="email" maxlength="254" required placeholder="you@example.com">
+                        <div class="invalid-feedback">Enter a valid email address.</div>
+                    </div>
+                    <div class="col-md-6"><label class="form-label" for="reg-phone">Phone number</label><input
+                            class="form-control" id="reg-phone" type="tel" pattern="[0-9+\(\) \-]{8,15}" required
+                            placeholder="+91 98765 43210">
+                        <div class="invalid-feedback">Enter a valid phone number.</div>
+                    </div>
+                    <div class="col-md-6"><label class="form-label" for="reg-exam">Preparing for</label><select
+                            class="form-select" id="reg-exam" required>
+                            <option value="">Choose exam</option>
+                            <option>UPSC</option>
+                            <option>MPSC</option>
+                        </select>
+                        <div class="invalid-feedback">Choose an examination.</div>
+                    </div>
+                    <div class="col-md-6"><label class="form-label" for="reg-city">City</label><input
+                            class="form-control" id="reg-city" maxlength="100" required placeholder="e.g. Pune">
+                        <div class="invalid-feedback">Please enter your city.</div>
+                    </div>
+                    <div class="col-md-6"><label class="form-label" for="reg-password">Password</label><input
+                            class="form-control" id="reg-password" type="password" minlength="6" maxlength="72" required
+                            placeholder="At least 6 characters">
+                        <div class="invalid-feedback">Use at least 6 characters.</div>
+                    </div>
+                    <div class="col-12 form-check ms-2"><input class="form-check-input" id="reg-terms" type="checkbox"
+                            required><label class="form-check-label" for="reg-terms">I agree to the demo terms and
+                            privacy notice.</label>
+                        <div class="invalid-feedback">Please confirm to continue.</div>
+                    </div>
+                    <div class="col-12"><button class="btn btn-teal w-100" type="submit">Create account</button>
+                    </div>
+                    <div class="col-12">
+                        <div class="alert alert-info d-none mb-0" id="register-message" role="status" aria-live="polite">
+                        </div>
+                    </div>
+                </form>
+                <p class="text-center small mt-4 mb-0">Already registered? <a href="login.html" class="text-link">Sign
+                        in</a></p>
+                <p class="demo-note mt-3"><i class="bi bi-info-circle me-1"></i>Your password is never stored in this
+                    browser. CivilPrep stores a secure password hash.</p>
+            </div>
+        </div>
+    </main>
+    <div id="site-footer"></div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/api-client.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/register.js"></script>
+</body>
+
+</html>
